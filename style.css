@@ -1,0 +1,1372 @@
+/* =====================================
+   JIFUNZE ZANZIBAR - MAIN STYLESHEET
+===================================== */
+
+/* 1. GLOBAL SETTINGS */
+
+:root {
+    --green: #173f35;
+    --deep-green: #102f28;
+    --light-green: #e8eee8;
+    --cream: #f8f5ed;
+    --sand: #d9bd8c;
+    --gold: #b58b4b;
+    --dark: #26332e;
+    --text: #626c65;
+    --white: #ffffff;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--dark);
+    background: var(--white);
+    line-height: 1.7;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+.container {
+    width: 90%;
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.section-padding {
+    padding: 90px 0;
+}
+
+h1, h2, h3 {
+    font-family: Georgia, 'Times New Roman', serif;
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+h2 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    color: var(--green);
+}
+
+p {
+    color: var(--text);
+}
+
+
+/* 2. HEADER AND NAVIGATION */
+
+.site-header {
+    background: var(--cream);
+    border-bottom: 1px solid #e8e3d8;
+    position: relative;
+    z-index: 10;
+}
+
+.nav-container {
+    min-height: 88px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    display: inline-flex;
+    flex-direction: column;
+    line-height: 1.1;
+}
+
+.logo-main {
+    color: var(--green);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 29px;
+    font-weight: bold;
+    letter-spacing: -1px;
+}
+
+.logo-sub {
+    color: var(--gold);
+    font-size: 10px;
+    letter-spacing: 5px;
+    margin-top: 5px;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    gap: 29px;
+}
+
+.main-nav a {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark);
+    transition: color 0.3s ease;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: var(--gold);
+}
+
+.main-nav .nav-button {
+    background: var(--green);
+    color: var(--white);
+    padding: 12px 21px;
+    border-radius: 3px;
+}
+
+.main-nav .nav-button:hover {
+    background: var(--gold);
+    color: var(--white);
+}
+
+.menu-toggle {
+    display: none;
+    border: none;
+    background: none;
+    font-size: 27px;
+    color: var(--green);
+    cursor: pointer;
+}
+
+
+/* 3. HERO SECTION */
+
+.hero {
+    background: var(--cream);
+    padding: 85px 0 100px;
+}
+
+.hero-content {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 65px;
+}
+
+.eyebrow {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    color: var(--green);
+    font-size: clamp(3rem, 6vw, 5rem);
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.hero-description {
+    font-size: 16px;
+    max-width: 510px;
+    margin-bottom: 32px;
+}
+
+.hero-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 14px 25px;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.btn-primary {
+    background: var(--green);
+    color: var(--white);
+}
+
+.btn-primary:hover {
+    background: var(--gold);
+    transform: translateY(-2px);
+}
+
+.btn-secondary {
+    border: 1px solid var(--green);
+    color: var(--green);
+}
+
+.btn-secondary:hover {
+    background: var(--green);
+    color: var(--white);
+}
+
+.hero-note {
+    font-size: 12px;
+    margin-top: 27px;
+    letter-spacing: 0.3px;
+}
+
+.hero-visual {
+    width: 100%;
+    height: 440px;
+    min-width: 0;
+    overflow: hidden;
+    border-radius: 3px;
+    box-shadow: 20px 20px 0 var(--sand);
+}
+
+.hero-image {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+}
+
+.hero-image-placeholder p {
+    color: #e5d6b8;
+    font-size: 13px;
+    margin-top: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* 4. INTRODUCTION */
+
+.intro {
+    text-align: center;
+    background: var(--white);
+}
+
+.intro-content {
+    max-width: 800px;
+}
+
+.intro h2 {
+    margin-bottom: 25px;
+}
+
+.intro p:not(.eyebrow) {
+    max-width: 720px;
+    margin: 0 auto 15px;
+    font-size: 15px;
+}
+
+
+/* 5. FEATURES */
+
+.features {
+    background: var(--cream);
+}
+
+.section-heading {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto 50px;
+}
+
+.section-heading h2 {
+    margin-bottom: 18px;
+}
+
+.section-heading > p:last-child {
+    font-size: 15px;
+}
+
+.feature-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.feature-card {
+    background: var(--white);
+    padding: 38px 30px;
+    border-bottom: 3px solid var(--sand);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.06);
+}
+
+.feature-icon {
+    color: var(--gold);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 29px;
+    margin-bottom: 22px;
+}
+
+.feature-card h3 {
+    color: var(--green);
+    font-size: 23px;
+    margin-bottom: 15px;
+}
+
+.feature-card p {
+    font-size: 14px;
+}
+
+
+/* 6. COURSE PREVIEW */
+
+.courses-preview {
+    background: var(--white);
+}
+
+.courses-content {
+    display: grid;
+    grid-template-columns: 1fr 0.85fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.courses-content h2 {
+    margin-bottom: 22px;
+}
+
+.courses-content > div:first-child p:not(.eyebrow) {
+    margin-bottom: 30px;
+    max-width: 520px;
+}
+
+.course-highlight {
+    background: var(--green);
+    color: var(--white);
+    padding: 45px;
+    border-radius: 3px;
+}
+
+.course-label {
+    color: var(--sand);
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.course-highlight h3 {
+    font-size: 32px;
+    margin-top: 18px;
+}
+
+.course-highlight > p {
+    color: #e0d9c9;
+    margin: 8px 0 25px;
+}
+
+.course-highlight ul {
+    list-style: none;
+}
+
+.course-highlight li {
+    color: #f4f1e9;
+    font-size: 14px;
+    padding: 10px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.course-highlight li::before {
+    content: "✓";
+    color: var(--sand);
+    margin-right: 12px;
+}
+
+
+/* 7. LEARNING OPTIONS */
+
+.learning-options {
+    background: var(--light-green);
+}
+
+.options-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.option-item {
+    padding: 30px;
+    background: rgba(255, 255, 255, 0.7);
+    border-radius: 3px;
+}
+
+.option-item h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.option-item p {
+    font-size: 14px;
+}
+
+
+/* 8. FINAL CALL TO ACTION */
+
+.final-cta {
+    background: var(--green);
+    text-align: center;
+}
+
+.final-cta h2 {
+    color: var(--white);
+    margin-bottom: 20px;
+}
+
+.final-cta > .container > p:not(.eyebrow) {
+    color: #d8e1db;
+    margin-bottom: 30px;
+}
+
+.final-cta .eyebrow {
+    color: var(--sand);
+}
+
+.btn-light {
+    background: var(--cream);
+    color: var(--green);
+}
+
+.btn-light:hover {
+    background: var(--sand);
+    transform: translateY(-2px);
+}
+
+
+/* 9. FOOTER */
+
+.site-footer {
+    background: var(--deep-green);
+    padding-top: 65px;
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    gap: 55px;
+    padding-bottom: 55px;
+}
+
+.footer-logo .logo-main {
+    color: var(--white);
+}
+
+.footer-brand p {
+    color: #c3d0c7;
+    font-size: 13px;
+    max-width: 300px;
+    margin-top: 20px;
+}
+
+.footer-links,
+.footer-contact {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    color: var(--white);
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.footer-links a,
+.footer-contact a,
+.footer-contact p {
+    color: #c3d0c7;
+    font-size: 13px;
+}
+
+.footer-links a:hover,
+.footer-contact a:hover {
+    color: var(--sand);
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255, 255, 255, 0.12);
+    text-align: center;
+    padding: 20px;
+}
+
+.footer-bottom p {
+    color: #aabbb0;
+    font-size: 12px;
+}
+
+
+/* 10. RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .main-nav {
+        gap: 15px;
+    }
+
+    .main-nav a {
+        font-size: 12px;
+    }
+
+    .hero-content {
+        gap: 35px;
+    }
+
+    .hero h1 {
+        font-size: 3.5rem;
+    }
+
+    .courses-content {
+        gap: 40px;
+    }
+
+    .course-highlight {
+        padding: 30px;
+    }
+}
+
+
+@media (max-width: 700px) {
+
+    .section-padding {
+        padding: 65px 0;
+    }
+
+    .nav-container {
+        min-height: 75px;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .main-nav {
+        display: none;
+        position: absolute;
+        top: 75px;
+        left: 0;
+        width: 100%;
+        background: var(--cream);
+        padding: 20px 5%;
+        flex-direction: column;
+        align-items: stretch;
+        gap: 18px;
+        border-top: 1px solid #e8e3d8;
+    }
+
+    .main-nav.show {
+        display: flex;
+    }
+
+    .main-nav a {
+        font-size: 14px;
+    }
+
+    .main-nav .nav-button {
+        text-align: center;
+    }
+
+    .hero {
+        padding: 65px 0 75px;
+    }
+
+    .hero-content,
+    .courses-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .hero h1 {
+        font-size: 3.2rem;
+    }
+
+    .hero-visual {
+        margin-top: 25px;
+        height: 250px;
+        box-shadow: 10px 0 var(--sand);
+    }
+
+    .feature-grid,
+    .options-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .feature-card {
+        padding: 30px;
+    }
+
+    .courses-content {
+        gap: 45px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .final-cta h2 {
+        font-size: 2.2rem;
+    }
+
+}
+
+
+@media (max-width: 400px) {
+
+    .hero h1 {
+        font-size: 2.7rem;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .hero-image-placeholder span {
+        font-size: 25px;
+    }
+
+}
+/* JIFUNZE ZANZIBAR LOGO */
+
+.logo-image {
+    display: block;
+    width: 155px;
+    height: auto;
+}
+
+.footer-logo-image {
+    filter: invert(1);
+    width: 155px;
+}
+
+
+/* =====================================
+   SWAHILI LESSONS PAGE
+===================================== */
+
+.page-hero {
+    background: var(--cream);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.page-hero .container {
+    max-width: 850px;
+}
+
+.page-hero h1 {
+    color: var(--green);
+    font-size: clamp(2.7rem, 5vw, 4.5rem);
+    margin-bottom: 22px;
+}
+
+.page-hero > .container > p:not(.eyebrow) {
+    max-width: 680px;
+    margin: 0 auto 30px;
+}
+
+.lesson-intro {
+    background: var(--white);
+}
+
+.lesson-intro-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.lesson-intro h2,
+.lesson-topics h2 {
+    margin-bottom: 20px;
+}
+
+.lesson-intro-content > div:last-child p {
+    margin-bottom: 16px;
+}
+
+.lesson-approach {
+    background: var(--light-green);
+}
+
+.lesson-approach-grid,
+.personalised-grid,
+.lesson-location-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.lesson-approach-card {
+    background: var(--white);
+    padding: 35px 30px;
+    border-bottom: 3px solid var(--sand);
+}
+
+.lesson-approach-card span {
+    display: block;
+    color: var(--gold);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 29px;
+    margin-bottom: 20px;
+}
+
+.lesson-approach-card h3,
+.personalised-grid h3,
+.lesson-location-grid h3 {
+    color: var(--green);
+    font-size: 22px;
+    margin-bottom: 14px;
+}
+
+.lesson-approach-card p,
+.personalised-grid p,
+.lesson-location-grid p {
+    font-size: 14px;
+}
+
+.lesson-topics {
+    background: var(--white);
+}
+
+.lesson-topics-content {
+    display: grid;
+    grid-template-columns: 0.9fr 1.1fr;
+    gap: 75px;
+    align-items: center;
+}
+
+.lesson-topics-list {
+    border-top: 1px solid #e8e3d8;
+}
+
+.lesson-topic {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+    padding: 17px 5px;
+    border-bottom: 1px solid #e8e3d8;
+}
+
+.lesson-topic span {
+    color: var(--gold);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 18px;
+}
+
+.lesson-topic p {
+    color: var(--dark);
+    font-size: 14px;
+}
+
+.personalised-lessons {
+    background: var(--cream);
+}
+
+.personalised-grid > div,
+.lesson-location-grid article {
+    background: var(--white);
+    padding: 30px;
+    border-radius: 3px;
+}
+
+.lesson-locations {
+    background: var(--white);
+}
+
+.lesson-location-grid article {
+    border: 1px solid #eee9df;
+}
+
+@media (max-width: 700px) {
+
+    .page-hero {
+        padding: 65px 0;
+    }
+
+    .lesson-intro-content,
+    .lesson-topics-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .lesson-approach-grid,
+    .personalised-grid,
+    .lesson-location-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =====================================
+   ABOUT US PAGE
+===================================== */
+
+.about-intro-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.about-image {
+    height: 430px;
+    overflow: hidden;
+    border-radius: 12px;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-content h2,
+.why-content h2 {
+    margin-bottom: 22px;
+}
+
+.about-content p,
+.why-content p {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+.about-approach {
+    background: var(--light-cream);
+}
+
+.about-values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.about-value-card {
+    background: #fff;
+    padding: 35px 28px;
+    border-radius: 10px;
+}
+
+.value-number {
+    display: block;
+    color: var(--gold);
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 25px;
+}
+
+.about-value-card h3 {
+    margin-bottom: 15px;
+}
+
+.about-value-card p {
+    line-height: 1.7;
+}
+
+.why-jifunze-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+}
+
+.why-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+.why-list li {
+    position: relative;
+    padding-left: 28px;
+    margin-bottom: 15px;
+}
+
+.why-list li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.why-highlight {
+    background: var(--green);
+    color: #fff;
+    padding: 50px 40px;
+    border-radius: 12px;
+}
+
+.why-highlight h2 {
+    color: #fff;
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.why-highlight p {
+    line-height: 1.8;
+}
+
+.about-cta {
+    background: var(--light-cream);
+    text-align: center;
+}
+
+.about-cta h2 {
+    margin-bottom: 18px;
+}
+
+.about-cta p {
+    max-width: 600px;
+    margin: 0 auto 28px;
+    line-height: 1.7;
+}
+
+
+/* ABOUT PAGE RESPONSIVE */
+
+@media (max-width: 900px) {
+    .about-intro-grid,
+    .why-jifunze-grid {
+        gap: 35px;
+    }
+
+    .about-values-grid {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (max-width: 700px) {
+    .about-intro-grid,
+    .why-jifunze-grid,
+    .about-values-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+
+    .why-highlight {
+        padding: 35px 25px;
+    }
+}
+
+
+/* =====================================
+   CONTACT PAGE
+===================================== */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    gap: 70px;
+    align-items: start;
+}
+
+.contact-info h2 {
+    margin-bottom: 22px;
+}
+
+.contact-info > p {
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.contact-note {
+    margin-top: 30px;
+    padding-left: 20px;
+    border-left: 3px solid var(--gold);
+}
+
+.contact-note h3 {
+    margin-bottom: 8px;
+}
+
+.contact-note p {
+    line-height: 1.7;
+}
+
+.contact-form-wrapper {
+    background: var(--light-cream);
+    padding: 40px;
+    border-radius: 12px;
+}
+
+.contact-form-wrapper h2 {
+    margin-bottom: 10px;
+}
+
+.form-intro {
+    margin-bottom: 28px;
+    line-height: 1.6;
+}
+
+.contact-form .form-group {
+    margin-bottom: 20px;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    border: 1px solid #d6d0c4;
+    border-radius: 6px;
+    background: #fff;
+    font-family: inherit;
+    font-size: 15px;
+    color: var(--deep-green);
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+    outline: 2px solid var(--gold);
+    border-color: var(--gold);
+}
+
+.contact-form textarea {
+    resize: vertical;
+}
+
+.contact-form button {
+    width: 100%;
+    border: none;
+    cursor: pointer;
+    font-family: inherit;
+    font-size: 16px;
+}
+
+.contact-bottom {
+    background: var(--green);
+    color: #fff;
+    text-align: center;
+}
+
+.contact-bottom h2 {
+    color: #fff;
+    margin-bottom: 18px;
+}
+
+.contact-bottom p {
+    max-width: 600px;
+    margin: 0 auto;
+    line-height: 1.7;
+}
+
+
+/* CONTACT PAGE RESPONSIVE */
+
+@media (max-width: 900px) {
+    .contact-grid {
+        gap: 40px;
+    }
+
+    .contact-form-wrapper {
+        padding: 30px;
+    }
+}
+
+@media (max-width: 700px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .contact-form-wrapper {
+        padding: 25px 20px;
+    }
+}
+
+
+/* =====================================
+   COURSES & PRICING PAGE
+===================================== */
+
+.pricing-intro {
+    text-align: center;
+    background: var(--white);
+}
+
+.pricing-intro .container {
+    max-width: 800px;
+}
+
+.pricing-intro h2 {
+    margin-bottom: 20px;
+}
+
+.pricing-intro p:not(.eyebrow) {
+    margin-bottom: 15px;
+}
+
+.pricing-section {
+    background: var(--cream);
+}
+
+.pricing-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    align-items: stretch;
+}
+
+.pricing-card {
+    background: var(--white);
+    padding: 35px 28px;
+    border: 1px solid #eee9df;
+    display: flex;
+    flex-direction: column;
+}
+
+.pricing-card h3 {
+    color: var(--green);
+    font-size: 25px;
+    margin-bottom: 12px;
+}
+
+.pricing-description {
+    font-size: 14px;
+    min-height: 55px;
+    margin-bottom: 25px;
+}
+
+.price-option {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0;
+    border-top: 1px solid #e8e3d8;
+}
+
+.price-option span {
+    font-size: 13px;
+    color: var(--text);
+}
+
+.price-option strong {
+    color: var(--green);
+    font-size: 25px;
+    font-family: Georgia, 'Times New Roman', serif;
+}
+
+.lesson-duration {
+    font-size: 12px;
+    margin: 15px 0 25px;
+}
+
+.pricing-card .btn {
+    margin-top: auto;
+}
+
+.pricing-featured {
+    border: 2px solid var(--gold);
+    position: relative;
+}
+
+.pricing-badge {
+    display: inline-block;
+    align-self: flex-start;
+    background: var(--green);
+    color: var(--white);
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    padding: 7px 12px;
+    margin-bottom: 18px;
+}
+
+.pricing-note {
+    text-align: center;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+.included-section {
+    background: var(--white);
+}
+
+.included-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+}
+
+.included-grid > div {
+    padding: 30px;
+    background: var(--light-green);
+    border-left: 3px solid var(--sand);
+}
+
+.included-grid h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.included-grid p {
+    font-size: 14px;
+}
+
+.package-help {
+    background: var(--cream);
+}
+
+.package-help-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.package-help h2 {
+    margin-bottom: 20px;
+}
+
+.package-help-content > div:last-child p {
+    margin-bottom: 18px;
+}
+
+@media (max-width: 900px) {
+
+    .pricing-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .pricing-featured {
+        grid-column: 1 / -1;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .pricing-grid,
+    .included-grid,
+    .package-help-content {
+        grid-template-columns: 1fr;
+    }
+
+    .pricing-featured {
+        grid-column: auto;
+    }
+
+    .pricing-description {
+        min-height: auto;
+    }
+
+}
+
+
+/* THANK YOU PAGE */
+
+.thank-you-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 30px 20px;
+    background: var(--light-cream);
+}
+
+.thank-you-content {
+    max-width: 600px;
+}
+
+.thank-you-content .logo-image {
+    margin: 0 auto 35px;
+}
+
+.thank-you-content h1 {
+    margin: 15px 0 20px;
+}
+
+.thank-you-content p {
+    line-height: 1.8;
+    margin-bottom: 30px;
+}
+
+
+/* =====================================
+   TEACHER PROFILE
+===================================== */
+
+.teacher-profile-grid {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 60px;
+}
+
+.teacher-profile-image {
+    width: 100%;
+    max-width: 420px;
+    margin: 0 auto;
+}
+
+.teacher-profile-image img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.teacher-profile-content h2 {
+    margin-bottom: 20px;
+}
+
+.teacher-profile-content p {
+    line-height: 1.8;
+    margin-bottom: 16px;
+}
+
+/* MOBILE LAYOUT */
+
+@media (max-width: 768px) {
+
+    .teacher-profile-grid {
+        grid-template-columns: 1fr;
+        gap: 35px;
+    }
+
+    .teacher-profile-image {
+        max-width: 280px;
+    }
+
+    .teacher-profile-content {
+        text-align: center;
+    }
+
+}
+
+
