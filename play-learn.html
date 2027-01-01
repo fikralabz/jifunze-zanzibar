@@ -1,0 +1,170 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Practise Swahili with fun, practical games from Jifunze Zanzibar.">
+    <title>Play & Learn Swahili | Jifunze Zanzibar</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/play-learn.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container nav-container">
+            <a href="index.html" class="logo">
+                <img src="images/logo/jifunze-logo.png"
+                     alt="Jifunze Zanzibar logo"
+                     class="logo-image">
+            </a>
+
+            <nav class="main-nav">
+                <a href="index.html">Home</a>
+                <a href="lessons.html">Swahili Lessons</a>
+                <a href="courses.html">Courses & Pricing</a>
+                <a href="play-learn.html" class="active">Play & Learn</a>
+                <a href="about.html">About Us</a>
+                <a href="contact.html" class="nav-button">Contact Us</a>
+            </nav>
+
+            <button class="menu-toggle" aria-label="Toggle navigation"
+                    aria-expanded="false">?</button>
+        </div>
+    </header>
+
+    <main class="play-page">
+<section class="welcome-section">
+            <div class="play-container welcome-inner">
+                <div class="welcome-heading">
+                    <div class="welcome-topline"><span class="section-kicker">YOUR SWAHILI PRACTICE SPACE</span><button id="themeToggle" class="theme-toggle" type="button" aria-label="Switch colour theme"><span id="themeIcon">◐</span><span id="themeLabel">Dark mode</span></button></div>
+                    <h1>Play &amp; Learn Swahili</h1><h2>Small challenges. Real progress.</h2>
+                </div>
+                <p>
+                    Start with the beginner challenges below. You'll practise
+                    vocabulary, sentence building and everyday conversations
+                    inspired by life in Zanzibar.
+                </p>
+            </div>
+        </section>
+
+        <section class="games-section" id="games">
+            <div class="play-container">
+                <div class="section-heading">
+                    <span class="section-kicker">CHOOSE YOUR CHALLENGE</span>
+                    <h2>What would you like to practise?</h2>
+                    <p>Choose a game to begin. You can try them all.</p>
+                </div>
+
+                <div class="game-cards">
+                    <button class="game-card word-card" data-game="word"
+                            type="button">
+                        <span class="game-icon">??</span>
+                        <span class="game-number">CHALLENGE 01</span>
+                        <strong>Word Match</strong>
+                        <span class="game-description">
+                            Connect Swahili words with their English meanings.
+                        </span>
+                        <span class="game-card-link">Play now ?</span>
+                    </button>
+
+                    <button class="game-card sentence-card" data-game="sentence"
+                            type="button">
+                        <span class="game-icon">??</span>
+                        <span class="game-number">CHALLENGE 02</span>
+                        <strong>Complete the Sentence</strong>
+                        <span class="game-description">
+                            Choose the missing word and build your sentences.
+                        </span>
+                        <span class="game-card-link">Play now ?</span>
+                    </button>
+
+                    <button class="game-card situation-card" data-game="situation"
+                            type="button">
+                        <span class="game-icon">??</span>
+                        <span class="game-number">CHALLENGE 03</span>
+                        <strong>Real Zanzibar Situations</strong>
+                        <span class="game-description">
+                            Try useful Swahili responses for everyday situations.
+                        </span>
+                        <span class="game-card-link">Play now ?</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <section class="game-area-section" id="gameArea" hidden>
+            <div class="play-container">
+                <div class="game-panel">
+                    <div class="game-panel-top">
+                        <button id="backToGames" class="back-button" type="button">
+                            ? All games
+                        </button>
+                        <span id="gameCategory" class="game-category">
+                            BEGINNER CHALLENGE
+                        </span>
+                    </div>
+
+                    <div class="game-heading">
+                        <h2 id="gameTitle">Word Match</h2>
+                        <p id="gameInstructions"></p>
+                    </div>
+
+                    <div class="game-progress">
+                        <div class="progress-info">
+                            <span id="questionProgress">Question 1 of 5</span>
+                            <span id="scoreDisplay">Score: 0</span>
+                        </div>
+                        <div class="progress-track">
+                            <div id="progressBar" class="progress-fill"></div>
+                        </div>
+                    </div>
+
+                    <div id="gameContent" class="game-content"></div>
+
+                    <div id="feedback" class="feedback" aria-live="polite"></div>
+
+                    <div class="game-controls">
+                        <button id="nextButton" class="play-primary-button"
+                                type="button" disabled>
+                            Next ?
+                        </button>
+                        <button id="restartButton" class="restart-button"
+                                type="button">
+                            Start again
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="practice-note">
+            <div class="play-container practice-note-inner">
+                <span class="practice-note-icon">??</span>
+                <div>
+                    <h2>Learning a language takes practice.</h2>
+                    <p>
+                        Try the challenges, learn from your mistakes and
+                        remember to use what you learn in real conversations.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="container">
+            <p>&copy; 2026 Jifunze Zanzibar. All rights reserved.</p>
+            <p>
+                Learn Swahili. Experience Zanzibar.
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+    <script src="js/play-learn.js"></script>
+</body>
+</html>

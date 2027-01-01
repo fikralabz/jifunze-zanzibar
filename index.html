@@ -1,302 +1,500 @@
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Learn Swahili in Zanzibar with Jifunze Zanzibar. Enjoy structured private lessons, practical conversation and local cultural experiences.">
-    <title>Jifunze Zanzibar | Learn Swahili in Zanzibar</title>
-    <link rel="stylesheet" href="css/style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Learn Swahili with interactive games, books, worksheets and practical learning resources from Jifunze Zanzibar.">
+  <title>Jifunze Zanzibar | Swahili Learning Hub</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/home.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header class="site-header">
-        <div class="container nav-container">
+  <header class="site-header">
+    <div class="container nav-container">
 
-            <a href="index.html" class="logo">
-                <img src="images/logo/jifunze-logo.png"
-                alt="jifunze zanzibar logo"
-                class="logo-image">
-            </a>
+      <a href="index.html" class="logo">
+        <img src="images/logo/jifunze-logo.png"
+             alt="Jifunze Zanzibar logo"
+             class="logo-image">
+      </a>
 
-            <nav class="main-nav">
-                <a href="index.html" class="active">Home</a>
-                <a href="lessons.html">Swahili Lessons</a>
-                <a href="courses.html">Courses & Pricing</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html" class="nav-button">Contact Us</a>
-            </nav>
+      <nav class="main-nav" aria-label="Top navigation">
+        <a href="about.html">About Us</a>
+        <a href="contact.html" class="nav-button">Contact Us</a>
+      </nav>
 
-            <button class="menu-toggle" aria-label="Toggle navigation">
-                ☰
-            </button>
+      <button class="menu-toggle"
+              aria-label="Toggle navigation"
+              aria-expanded="false">☰</button>
+
+    </div>
+  </header>
+
+
+  <main class="home-page">
+
+    <section class="resources-section" id="learning-resources">
+
+      <div class="home-container">
+
+        <div class="home-learning-layout">
+
+          <div class="home-main-content">
+
+            <!-- WELCOME HEADING -->
+
+            <div class="karibu-heading">
+              <h1>
+                Karibu!
+                <span>Let’s Learn Swahili</span>
+              </h1>
+            </div>
+
+
+            <!-- FEATURED BLOG SLIDER -->
+
+            <section class="blog-feature" aria-label="Featured blog posts">
+
+              <div class="blog-slider-window">
+
+                <div class="blog-slider-track" id="blogSliderTrack">
+
+                  <a class="blog-slide blog-slide-link"
+                     href="blog.html#stone-town">
+
+                    <div class="blog-slide-copy">
+                      <h2>A Walk Through the Stories of Stone Town</h2>
+
+                      <p>
+                        Behind the carved doors and winding streets are
+                        layers of history, trade and culture that continue
+                        to shape everyday life in Zanzibar.
+                      </p>
+                    </div>
+
+                    <div class="blog-image-link">
+                      <img src="images/blog/stone-town.svg"
+                           alt="Illustration of Stone Town rooftops and the Indian Ocean">
+                    </div>
+
+                  </a>
+
+
+                  <a class="blog-slide blog-slide-link"
+                     href="blog.html#market-language">
+
+                    <div class="blog-slide-copy">
+                      <h2>Swahili You Can Use at the Market</h2>
+
+                      <p>
+                        Learn useful words and natural phrases for asking
+                        prices, choosing fresh produce and having friendly
+                        conversations at the soko.
+                      </p>
+                    </div>
+
+                    <div class="blog-image-link">
+                      <img src="images/blog/market-language.svg"
+                           alt="Illustration of a colourful Swahili market with fruit and spices">
+                    </div>
+
+                  </a>
+
+
+                  <a class="blog-slide blog-slide-link"
+                     href="blog.html#habari">
+
+                    <div class="blog-slide-copy">
+                      <h2>More Than a Greeting: The Meaning of “Habari?”</h2>
+
+                      <p>
+                        A simple greeting can open a conversation.
+                        Discover how “habari” is used and how to respond
+                        naturally in everyday Swahili.
+                      </p>
+                    </div>
+
+                    <div class="blog-image-link">
+                      <img src="images/blog/habari.svg"
+                           alt="Illustration of two people greeting each other in Zanzibar">
+                    </div>
+
+                  </a>
+
+                </div>
+
+              </div>
+
+
+              <div class="blog-slider-dots"
+                   id="blogSliderDots"
+                   aria-label="Choose a featured post">
+
+                <button type="button"
+                        class="blog-dot is-active"
+                        aria-label="Show post 1"
+                        aria-current="true"></button>
+
+                <button type="button"
+                        class="blog-dot"
+                        aria-label="Show post 2"></button>
+
+                <button type="button"
+                        class="blog-dot"
+                        aria-label="Show post 3"></button>
+
+              </div>
+
+            </section>
+
+
+            <!-- LEARNING RESOURCES -->
+
+            <div class="resources-heading">
+
+              <span class="home-section-label">YOUR LEARNING SPACE</span>
+
+              <h2>What would you like to explore?</h2>
+
+              <p>
+                Choose your learning path and start practising Swahili.
+              </p>
+
+            </div>
+
+
+            <div class="resource-grid">
+
+
+              <a href="play-learn.html"
+                 class="resource-card resource-games">
+
+                <div class="resource-icon">🎮</div>
+
+                <span class="resource-tag">PLAY &amp; PRACTISE</span>
+
+                <h3>Games &amp; Challenges</h3>
+
+                <p>
+                  Test your knowledge, solve challenges and practise
+                  everyday Swahili.
+                </p>
+
+              </a>
+
+
+              <a href="books.html"
+                 class="resource-card resource-books">
+
+                <div class="resource-icon">📚</div>
+
+                <span class="resource-tag">LEARN STEP BY STEP</span>
+
+                <h3>Books</h3>
+
+                <p>
+                  Explore structured Swahili learning books,
+                  workbooks and study guides.
+                </p>
+
+              </a>
+
+
+              <a href="worksheets.html"
+                 class="resource-card resource-worksheets">
+
+                <div class="resource-icon">📝</div>
+
+                <span class="resource-tag">PRACTICAL EXERCISES</span>
+
+                <h3>Worksheets &amp; Handouts</h3>
+
+                <p>
+                  Practise what you've learned with exercises,
+                  printable sheets and activities.
+                </p>
+
+              </a>
+
+
+              <a href="tests.html"
+                 class="resource-card resource-tests">
+
+                <div class="resource-icon">🏆</div>
+
+                <span class="resource-tag">CHECK YOUR PROGRESS</span>
+
+                <h3>Tests &amp; Progress Checks</h3>
+
+                <p>
+                  Challenge yourself and discover how much
+                  Swahili you have learned.
+                </p>
+
+              </a>
+
+
+              <a href="vocabulary.html"
+                 class="resource-card resource-vocabulary">
+
+                <div class="resource-icon">🔤</div>
+
+                <span class="resource-tag">BUILD YOUR WORD BANK</span>
+
+                <h3>Vocabulary</h3>
+
+                <p>
+                  Explore Swahili words grouped by topics such as
+                  the kitchen, school and marketplace.
+                </p>
+
+              </a>
+
+
+              <a href="story-books.html"
+                 class="resource-card resource-stories">
+
+                <div class="resource-icon">📖</div>
+
+                <span class="resource-tag">READ &amp; UNDERSTAND</span>
+
+                <h3>Story Books</h3>
+
+                <p>
+                  Read Swahili stories and develop comprehension
+                  through engaging texts.
+                </p>
+
+              </a>
+
+
+              <a href="swahili-music.html"
+                 class="resource-card resource-music">
+
+                <div class="resource-icon">🎵</div>
+
+                <span class="resource-tag">LISTEN &amp; DISCOVER</span>
+
+                <h3>Swahili Music</h3>
+
+                <p>
+                  Discover music, sounds and cultural expressions
+                  from the Swahili-speaking world.
+                </p>
+
+              </a>
+
+
+              <a href="proverbs.html"
+                 class="resource-card resource-proverbs">
+
+                <div class="resource-icon">💬</div>
+
+                <span class="resource-tag">WISDOM IN LANGUAGE</span>
+
+                <h3>Proverbs &amp; Sayings</h3>
+
+                <p>
+                  Learn meaningful Swahili expressions and the
+                  ideas behind them.
+                </p>
+
+              </a>
+
+
+            </div>
+
+          </div>
+
+
+          <!-- RIGHT-SIDE VERTICAL MENU -->
+
+          <nav class="home-side-nav" aria-label="Main navigation">
+
+            <span class="side-nav-title">EXPLORE JIFUNZE</span>
+
+            <a class="side-nav-active" href="index.html">Home</a>
+
+            <a href="play-learn.html">Games &amp; Challenges</a>
+
+            <a href="lessons.html">Private Lessons</a>
+
+            <a href="courses.html">Courses &amp; Pricing</a>
+
+          </nav>
 
         </div>
-    </header>
+
+      </div>
+
+    </section>
 
 
-    <!-- Hero Section -->
-    <main>
+    <!-- PRIVATE LESSONS - WHOLE SECTION IS CLICKABLE -->
 
-        <section class="hero">
-            <div class="container hero-content">
+    <a href="lessons.html"
+       class="private-lessons-section private-lessons-link">
 
-                <div class="hero-text">
-                    <p class="eyebrow">KARIBU ZANZIBAR</p>
+      <div class="home-container lessons-inner">
 
-                    <h1>
-                        Learn Swahili.<br>
-                        Experience Zanzibar.
-                    </h1>
+        <div class="lessons-symbol">🌴</div>
 
-                    <p class="hero-description">
-                        Discover the language, connect with the people,
-                        and experience the culture through practical,
-                        personalised Swahili lessons.
-                    </p>
+        <div class="lessons-text">
 
-                    <div class="hero-buttons">
-                        <a href="contact.html" class="btn btn-primary">
-                            Book a Lesson
-                        </a>
+          <span class="home-section-label">LEARN IN ZANZIBAR</span>
 
-                        <a href="courses.html" class="btn btn-secondary">
-                            Explore Our Courses
-                        </a>
-                    </div>
+          <h2>Would you prefer a personal teacher?</h2>
 
-                    <p class="hero-note">
-                        Private lessons · Practical learning · Local culture
-                    </p>
-                </div>
-
-                <div class="hero-visual">
-                    <img 
-                        src="images/hero/stone-town.jpg"
-                        alt="historic streets of stonetown, Zanzibar"
-                        class="hero-image"
-                        >
-                </div>
-            </div>
-        </section>
-
-        <!-- Introduction -->
-        <section class="intro section-padding">
-            <div class="container intro-content">
-
-                <p class="eyebrow">MORE THAN WORDS</p>
-
-                <h2>Swahili is your gateway to Zanzibar.</h2>
-
-                <p>
-                    Learning Swahili opens the door to meaningful
-                    conversations, deeper cultural understanding,
-                    and more memorable experiences.
-                </p>
-
-                <p>
-                    At Jifunze Zanzibar, we combine structured language
-                    teaching with practical everyday Swahili, helping
-                    you communicate with greater confidence in real-life
-                    situations.
-                </p>
-
-            </div>
-        </section>
-
-
-        <!-- Why Learn With Us -->
-        <section class="features section-padding">
-            <div class="container">
-
-                <div class="section-heading">
-                    <p class="eyebrow">THE JIFUNZE EXPERIENCE</p>
-                    <h2>A practical way to learn Swahili</h2>
-                    <p>
-                        Build real language skills while discovering
-                        the Swahili-speaking world around you.
-                    </p>
-                </div>
-
-                <div class="feature-grid">
-
-                    <article class="feature-card">
-                        <div class="feature-icon">01</div>
-                        <h3>Structured Lessons</h3>
-                        <p>
-                            Follow a progressive learning programme
-                            designed to develop your speaking,
-                            listening, reading and grammar skills.
-                        </p>
-                    </article>
-
-                    <article class="feature-card">
-                        <div class="feature-icon">02</div>
-                        <h3>Everyday Swahili</h3>
-                        <p>
-                            Learn natural expressions and common
-                            phrases used in everyday conversations
-                            in Zanzibar.
-                        </p>
-                    </article>
-
-                    <article class="feature-card">
-                        <div class="feature-icon">03</div>
-                        <h3>Real-Life Practice</h3>
-                        <p>
-                            Connect what you learn in lessons with
-                            practical situations and conversations
-                            beyond the classroom.
-                        </p>
-                    </article>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Courses Preview -->
-        <section class="courses-preview section-padding">
-            <div class="container courses-content">
-
-                <div>
-                    <p class="eyebrow">START YOUR JOURNEY</p>
-                    <h2>Learn at your own pace.</h2>
-
-                    <p>
-                        Whether you are completely new to Swahili
-                        or already know a few words, our private
-                        lessons are designed around your learning
-                        goals and level.
-                    </p>
-
-                    <a href="courses.html" class="btn btn-primary">
-                        View Courses & Pricing
-                    </a>
-                </div>
-
-                <div class="course-highlight">
-                    <span class="course-label">OUR MAIN PROGRAMME</span>
-                    <h3>Jifunze Swahili</h3>
-                    <p>Structured Private Course</p>
-                    <ul>
-                        <li>Personalised private lessons</li>
-                        <li>Progressive learning programme</li>
-                        <li>Speaking and listening practice</li>
-                        <li>Practical Zanzibar conversations</li>
-                    </ul>
-                </div>
-
-            </div>
-        </section>
-
-
-        <!-- Flexible Learning -->
-        <section class="learning-options section-padding">
-            <div class="container">
-
-                <div class="section-heading">
-                    <p class="eyebrow">LEARN YOUR WAY</p>
-                    <h2>Lessons that fit your stay.</h2>
-                    <p>
-                        Choose a suitable place for your private
-                        Swahili lessons in Zanzibar.
-                    </p>
-                </div>
-
-                <div class="options-grid">
-
-                    <div class="option-item">
-                        <h3>At Your Accommodation</h3>
-                        <p>
-                            Arrange a lesson at your hotel,
-                            accommodation or home.
-                        </p>
-                    </div>
-
-                    <div class="option-item">
-                        <h3>At Our Teaching Location</h3>
-                        <p>
-                            Join us at an agreed Jifunze teaching
-                            location.
-                        </p>
-                    </div>
-
-                    <div class="option-item">
-                        <h3>Practical Experiences</h3>
-                        <p>
-                            Take your learning beyond the lesson
-                            through real-life practice.
-                        </p>
-                    </div>
-
-                </div>
-            </div>
-        </section>
-
-
-        <!-- Final Call to Action -->
-        <section class="final-cta section-padding">
-            <div class="container">
-                <p class="eyebrow">TUANZE PAMOJA — LET'S BEGIN TOGETHER</p>
-
-                <h2>Your Swahili journey starts here.</h2>
-
-                <p>
-                    Get in touch and let's find the right lessons
-                    for your goals and schedule.
-                </p>
-
-                <a href="contact.html" class="btn btn-light">
-                    Enquire About Lessons
-                </a>
-            </div>
-        </section>
-
-    </main>
-
-
-    <!-- Footer -->
-    <footer class="site-footer">
-        <div class="container footer-content">
-
-            <div class="footer-brand">
-                <a href="index.html" class="logo footer-logo">
-                <img src="images/logo/jifunze-logo.png"
-                alt="jifunze zanzibar logo"
-                class="logo-image footer-logo-image">
-                </a>
-
-                <p>
-                    Learn the language. Experience the culture.
-                    Connect with the people.
-                </p>
-            </div>
-
-            <div class="footer-links">
-                <h3>Explore</h3>
-                <a href="lessons.html">Swahili Lessons</a>
-                <a href="courses.html">Courses & Pricing</a>
-                <a href="about.html">About Us</a>
-                <a href="contact.html">Contact</a>
-            </div>
-
-            <div class="footer-contact">
-                <h3>Get in Touch</h3>
-                <p>Interested in learning Swahili?</p>
-                <a href="contact.html">Make an enquiry</a>
-            </div>
+          <p>
+            Learn Swahili with Teacher Rashid through structured
+            private lessons and practical everyday conversation
+            in Zanzibar.
+          </p>
 
         </div>
 
-        <div class="footer-bottom">
-            <p>© 2026 Jifunze Zanzibar. All rights reserved.</p>
-        </div>
-    </footer>
+      </div>
+
+    </a>
 
 
-    <script src="js/script.js"></script>
+    <!-- FINAL INVITATION -->
+
+    <section class="home-ending">
+
+      <div class="home-container">
+
+        <h2>Ready to start learning?</h2>
+
+        <p>
+          Karibu! Your Swahili learning journey starts here.
+        </p>
+
+        <a href="play-learn.html" class="home-button">
+          Play &amp; Learn Swahili →
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer class="site-footer">
+
+    <div class="container">
+
+      <p>&copy; 2026 Jifunze Zanzibar. All rights reserved.</p>
+
+      <p>Learn Swahili. Experience Zanzibar.</p>
+
+      <div class="home-footer-links">
+
+        <a href="play-learn.html">Games</a>
+        <a href="lessons.html">Private Lessons</a>
+        <a href="courses.html">Courses</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+
+      </div>
+
+    </div>
+
+  </footer>
+
+
+  <!-- BLOG SLIDER SCRIPT -->
+
+  <script>
+  (() => {
+
+    const track = document.getElementById('blogSliderTrack');
+    const slider = document.querySelector('.blog-feature');
+
+    const dots = Array.from(
+      document.querySelectorAll('.blog-dot')
+    );
+
+    if (!track || !slider || !dots.length) return;
+
+    let current = 0;
+    let autoSlide;
+
+
+    const showSlide = (index) => {
+
+      current = (index + dots.length) % dots.length;
+
+      track.style.transform =
+        `translateX(-${current * 100}%)`;
+
+      dots.forEach((dot, i) => {
+
+        dot.classList.toggle('is-active', i === current);
+
+        if (i === current) {
+          dot.setAttribute('aria-current', 'true');
+        } else {
+          dot.removeAttribute('aria-current');
+        }
+
+      });
+
+    };
+
+
+    const startAutoSlide = () => {
+
+      clearInterval(autoSlide);
+
+      autoSlide = setInterval(() => {
+
+        showSlide(current + 1);
+
+      }, 5500);
+
+    };
+
+
+    const stopAutoSlide = () => {
+
+      clearInterval(autoSlide);
+
+    };
+
+
+    dots.forEach((dot, i) => {
+
+      dot.addEventListener('click', () => {
+
+        showSlide(i);
+        startAutoSlide();
+
+      });
+
+    });
+
+
+    slider.addEventListener('mouseenter', stopAutoSlide);
+    slider.addEventListener('mouseleave', startAutoSlide);
+
+    slider.addEventListener('focusin', stopAutoSlide);
+    slider.addEventListener('focusout', startAutoSlide);
+
+
+    startAutoSlide();
+
+  })();
+  </script>
+
+
+  <script src="js/script.js"></script>
 
 </body>
 </html>
