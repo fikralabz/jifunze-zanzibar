@@ -1,0 +1,267 @@
+
+/* =====================================
+   JIFUNZE ZANZIBAR - BOOKS PAGE
+===================================== */
+
+/* PAGE INTRODUCTION */
+
+.books-hero {
+    background: var(--cream);
+    padding: 85px 0;
+    text-align: center;
+}
+
+.books-hero .container {
+    max-width: 850px;
+}
+
+.books-hero h1 {
+    color: var(--green);
+    font-size: clamp(2.7rem, 5vw, 4.5rem);
+    margin-bottom: 22px;
+}
+
+.books-hero > .container > p:not(.eyebrow) {
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+
+/* FEATURED BOOK */
+
+.featured-book {
+    background: var(--white);
+}
+
+.book-layout {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: center;
+    gap: 80px;
+}
+
+.book-cover {
+    background: var(--cream);
+    padding: 25px;
+    max-width: 430px;
+    margin: 0 auto;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.08);
+}
+
+.book-cover img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.book-details h2 {
+    margin-bottom: 15px;
+}
+
+.book-subtitle {
+    color: var(--gold);
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.book-details > p:not(.eyebrow) {
+    margin-bottom: 17px;
+    line-height: 1.8;
+}
+
+.book-highlights {
+    margin-top: 30px;
+}
+
+.book-highlights h3 {
+    color: var(--green);
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.book-highlights ul {
+    list-style: none;
+}
+
+.book-highlights li {
+    position: relative;
+    padding: 8px 0 8px 25px;
+    color: var(--text);
+    font-size: 14px;
+}
+
+.book-highlights li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--gold);
+    font-weight: bold;
+}
+
+.book-price {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 350px;
+    border-top: 1px solid #e8e3d8;
+    border-bottom: 1px solid #e8e3d8;
+    padding: 18px 0;
+    margin: 28px 0;
+}
+
+.book-price span {
+    color: var(--text);
+    font-size: 14px;
+}
+
+.book-price strong {
+    color: var(--green);
+    font-family: Georgia, 'Times New Roman', serif;
+    font-size: 30px;
+}
+
+.book-format {
+    font-size: 12px;
+    margin-top: 13px;
+}
+
+
+/* 10-LESSON PACKAGE */
+
+.book-package {
+    background: var(--light-green);
+}
+
+.package-content {
+    display: grid;
+    grid-template-columns: 1fr 0.9fr;
+    align-items: center;
+    gap: 70px;
+}
+
+.package-content h2 {
+    margin-bottom: 22px;
+}
+
+.package-content > div:first-child p:not(.eyebrow) {
+    margin-bottom: 18px;
+}
+
+.package-content > div:first-child .btn {
+    margin-top: 15px;
+}
+
+.package-highlight {
+    background: var(--green);
+    color: var(--white);
+    padding: 45px;
+}
+
+.package-label {
+    color: var(--sand);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.package-highlight h3 {
+    color: var(--white);
+    font-size: 30px;
+    margin: 18px 0;
+}
+
+.package-highlight > p:not(.package-label) {
+    color: #e0e8e2;
+    margin-bottom: 25px;
+}
+
+.package-highlight ul {
+    list-style: none;
+}
+
+.package-highlight li {
+    color: #f4f1e9;
+    font-size: 14px;
+    padding: 12px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.package-highlight li::before {
+    content: "✓";
+    color: var(--sand);
+    margin-right: 12px;
+}
+
+
+/* MORE BOOKS */
+
+.more-books {
+    background: var(--white);
+}
+
+.coming-soon-card {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 45px;
+    text-align: center;
+    background: var(--cream);
+    border-bottom: 3px solid var(--sand);
+}
+
+.coming-soon-card span {
+    color: var(--gold);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.coming-soon-card h3 {
+    color: var(--green);
+    font-size: 25px;
+    margin: 15px 0;
+}
+
+.coming-soon-card p {
+    font-size: 14px;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 900px) {
+
+    .book-layout,
+    .package-content {
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .books-hero {
+        padding: 65px 0;
+    }
+
+    .book-layout,
+    .package-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .book-cover {
+        max-width: 330px;
+    }
+
+    .package-highlight {
+        padding: 30px;
+    }
+
+    .coming-soon-card {
+        padding: 30px 22px;
+    }
+
+}
